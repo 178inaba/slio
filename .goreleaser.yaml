@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=https://goreleaser.com/static/schema.json
 
-# This configuration is shared in shape with the sibling CLIs (cflio, rdsh),
+# This configuration is shared in shape with the sibling CLIs (atlio, rdsh),
 # so a change worth making here is usually worth making there too.
 version: 2
 
