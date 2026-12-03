@@ -380,7 +380,7 @@ func TestGroupTypoIsRecordedNotReturned(t *testing.T) {
 	}
 }
 
-// TestClassifyFailure covers the contract slio shares with cflio and rdsh:
+// TestClassifyFailure covers the contract slio shares with atlio and rdsh:
 // 0 on success, 124 when --timeout expired, 1 for everything else. An agent
 // reads 124 as "raise the deadline and retry", so nothing else may produce
 // it. An interrupt has no row here — it terminates the process by the
